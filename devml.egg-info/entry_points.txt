@@ -1,0 +1,2 @@
+[console_scripts]
+devml = devml.cli.main:cli

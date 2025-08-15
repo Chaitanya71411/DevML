@@ -1,0 +1,14 @@
+setup.py
+devml/__init__.py
+devml/dashboard.py
+devml.egg-info/PKG-INFO
+devml.egg-info/SOURCES.txt
+devml.egg-info/dependency_links.txt
+devml.egg-info/entry_points.txt
+devml.egg-info/requires.txt
+devml.egg-info/top_level.txt
+devml/cli/__init__.py
+devml/cli/main.py
+devml/core/__init__.py
+devml/core/tracker.py
+devml/integrations/__init__.py

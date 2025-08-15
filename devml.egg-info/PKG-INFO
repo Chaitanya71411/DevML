@@ -1,0 +1,26 @@
+Metadata-Version: 2.4
+Name: devml
+Version: 0.1.0
+Summary: Developer-first ML experiment tracking
+Author: Chaitanya Agarwal
+Author-email: Chaitanya7141@gmail.com
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3.8+
+Requires-Python: >=3.8
+Requires-Dist: click>=8.0.0
+Requires-Dist: pandas>=1.3.0
+Requires-Dist: numpy>=1.21.0
+Requires-Dist: matplotlib>=3.4.0
+Requires-Dist: gitpython>=3.1.0
+Requires-Dist: flask>=2.0.0
+Requires-Dist: tabulate>=0.8.0
+Requires-Dist: plotly>=5.0.0
+Requires-Dist: jinja2>=3.0.0
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary

@@ -1,0 +1,59 @@
+{
+  "name": "devml-vscode",
+  "displayName": "DevML - ML Experiment Tracker",
+  "description": "View and manage ML experiments directly in VS Code",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": [
+    "onCommand:devml.viewExperiments",
+    "workspaceContains:.devml"
+  ],
+  "main": "./src/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "devml.viewExperiments",
+        "title": "DevML: View Experiments"
+      },
+      {
+        "command": "devml.startExperiment",
+        "title": "DevML: Start New Experiment"
+      },
+      {
+        "command": "devml.refreshExperiments",
+        "title": "DevML: Refresh Experiments"
+      }
+    ],
+    "views": {
+      "explorer": [
+        {
+          "id": "devmlExperiments",
+          "name": "DevML Experiments",
+          "when": "workspaceContains:.devml"
+        }
+      ]
+    },
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "devml",
+          "title": "DevML",
+          "icon": "$(beaker)"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.60.0",
+    "@types/node": "14.x",
+    "typescript": "^4.4.4"
+  }
+}
